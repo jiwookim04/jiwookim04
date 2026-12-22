@@ -1,2 +1,13 @@
-# jiwoo-kim
-Personal GitHub profile of Jiwoo Kim | Electrical and Electronics Engineering | Semiconductor R&amp;D
+# Jiwoo Kim
+
+**Chung-Ang University** · South Korea
+
+I am an undergraduate student in Electrical Engineering with a particular interest in semiconductor devices, fabrication processes, materials, and advanced packaging.
+
+I am also interested in applying physical principles, computational methods, and AI-assisted tools to experimental data analysis and engineering problem-solving.
+
+### Research Interests
+
+- Semiconductor Devices and Fabrication Processes
+- Semiconductor Materials
+- Advanced Packaging and Thermal Management
