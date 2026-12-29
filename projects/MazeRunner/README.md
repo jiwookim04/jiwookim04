@@ -20,7 +20,7 @@ else if (yVal < 200) nextY--; // 위
 else if (yVal > 800) nextY++; // 아래
 ```
 
-[반복 이동 간격 150ms 설정](JoystickAndGameControl_Uno/JoystickAndGameControl_Uno.ino#L46) · [조이스틱 방향 판정과 이동·충돌 처리](JoystickAndGameControl_Uno/JoystickAndGameControl_Uno.ino#L432-L515)
+[반복 이동 간격 150ms 설정](Game/Game.ino#L46) · [조이스틱 방향 판정과 이동·충돌 처리](Game/Game.ino#L432-L515)
 
 **외장 설계와 3D 프린팅**  
 버튼의 돌출부와 패널에 끼워지는 부분의 지름이 달라 실제 부품을 출력물에 맞춰 보며 구멍 크기를 여러 차례 수정했다. 전원선이 빠져나갈 공간을 확보하고, 회로를 수정할 때 외장을 다시 열 수 있도록 결합부의 형태도 함께 검토했다.
@@ -44,8 +44,8 @@ Normal 시연에서는 화면의 체력이 3에서 1까지 줄어드는 동안 �
 
 | 스케치 | 담당 기능 |
 | --- | --- |
-| [조이스틱 입력과 게임 제어 · Arduino Uno](JoystickAndGameControl_Uno/JoystickAndGameControl_Uno.ino) | [난이도 선택](JoystickAndGameControl_Uno/JoystickAndGameControl_Uno.ino#L59), 조이스틱 입력, 충돌 판정, 128×64 OLED 표시, 체력 LED와 부저 제어 |
-| [미로 생성과 전송 · ESP32](MazeGenerationAndTransfer_ESP32/MazeGenerationAndTransfer_ESP32.ino) | 무작위 깊이 우선 탐색으로 15×15 미로 생성, 직렬 전송 후 딥 슬립 진입 |
+| [조이스틱 입력과 게임 제어 · Arduino Uno](Game/Game.ino) | [난이도 선택](Game/Game.ino#L59), 조이스틱 입력, 충돌 판정, 128×64 OLED 표시, 체력 LED와 부저 제어 |
+| [미로 생성과 전송 · ESP32](Maze/Maze.ino) | 무작위 깊이 우선 탐색으로 15×15 미로 생성, 직렬 전송 후 딥 슬립 진입 |
 
 Arduino IDE에서 보드별 폴더의 스케치를 각각 열어 사용. Uno에는 Adafruit GFX와 Adafruit SSD1306 라이브러리 필요.
 
